@@ -1,10 +1,11 @@
-> <mark>### 📌 In this fork (`main`)</mark>
->
-> **Useful for:** running `leros2` with **lerobot 0.6.1** (draccus 0.11.6) — the upstream `main` does not work with these versions.
->
-> **Problems solved:**
-> - Removed the draccus `ChoiceRegistry` decorator from the component configs, which broke config parsing with draccus ≥ 0.11.6.
-> - Added a `lerobot_rollout_compat` option to the pose action/state components: LeRobot 0.6.1 rollout only routes scalar features whose names end in `.pos`, so the pose features can now be exposed with that suffix while keeping the same values and order.
+<mark>
+**📌 In this fork** — branch `main`<br>
+**Useful for:** running `leros2` with **lerobot 0.6.1** (draccus 0.11.6) — the upstream `main` does not work with these versions.<br>
+**Problems solved:**<br>
+• Removed the draccus `ChoiceRegistry` decorator from the component configs, which broke config parsing with draccus ≥ 0.11.6<br>
+• Added a `lerobot_rollout_compat` option to the pose action/state components: LeRobot 0.6.1 rollout only routes scalar features whose names end in `.pos`, so the pose features can now be exposed with that suffix while keeping the same values and order
+</mark>
+
 
 ![LeROS2](./docs/logo.svg)
 
