@@ -6,7 +6,8 @@
 > - <mark>Removed the draccus `ChoiceRegistry` decorator from the component configs, which broke config parsing with draccus ≥ 0.11.6.</mark>
 > - <mark>Added a `lerobot_rollout_compat` option to the pose action/state components: LeRobot 0.6.1 rollout only routes scalar features whose names end in `.pos`, so the pose features can now be exposed with that suffix while keeping the same values and order.</mark>
 >
-> <mark>**Example configs:**</mark> quick smoke test configs used to create the [penzottimattia/leros2-test](https://huggingface.co/datasets/penzottimattia/leros2-test) dataset (record, train, rollout) are available in [`examples/lerobot`](./examples/lerobot/README.md).</mark>
+> <mark>**Example configs:**</mark>
+> <mark>quick smoke test configs used to create the [penzottimattia/leros2-test](https://huggingface.co/datasets/penzottimattia/leros2-test) dataset (record, train, rollout) are available in [`examples/lerobot`](./examples/lerobot/README.md).</mark>
 
 
 ![LeROS2](./docs/logo.svg)
