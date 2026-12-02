@@ -1,3 +1,11 @@
+> <mark>### 📌 In this fork (`main`)</mark>
+>
+> **Useful for:** running `leros2` with **lerobot 0.6.1** (draccus 0.11.6) — the upstream `main` does not work with these versions.
+>
+> **Problems solved:**
+> - Removed the draccus `ChoiceRegistry` decorator from the component configs, which broke config parsing with draccus ≥ 0.11.6.
+> - Added a `lerobot_rollout_compat` option to the pose action/state components: LeRobot 0.6.1 rollout only routes scalar features whose names end in `.pos`, so the pose features can now be exposed with that suffix while keeping the same values and order.
+
 ![LeROS2](./docs/logo.svg)
 
 Integrate any [ROS 2](https://www.ros.org/) robot or teleoperation device with [LeRobot](https://github.com/huggingface/lerobot). LeROS2 allows you to record and control robots using joint positions, end-effector poses, joint torques, or end-effector wrench actions. The framework aims to be completely composable to allow the combination of one or more robot arms with different cameras and grippers.
