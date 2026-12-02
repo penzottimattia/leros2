@@ -1,0 +1,42 @@
+dataset:
+  repo_id: penzottimattia/leros2-test
+  single_task: "test"
+  fps: 10
+  push_to_hub: false
+  streaming_encoding: true
+  rgb_encoder:
+    vcodec: h264
+    preset: ultrafast
+    pix_fmt: yuv420p
+
+robot:
+  type: ros2
+  state:
+    - type: pose_state
+      name: pose
+      topic: /left_cartesian_controller/current_pose
+
+    - type: compressed_image
+      name: front
+      topic: /realsense/camera_216322071978/color/image_raw/compressed
+      width: 320
+      height: 240
+    - type: compressed_image
+      name: back
+      topic: /realsense/camera_213322074048/color/image_raw/compressed
+      width: 320
+      height: 240
+
+  action:
+    - type: pose_action
+      name: pose
+      topic: /left_cartesian_controller/target_frame
+      frame_id: world
+
+teleop:
+  type: ros2
+  action:
+    - type: pose_state
+      name: pose
+      topic: /left_cartesian_controller/reference_frame
+
